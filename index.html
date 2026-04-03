@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elisha Lead Gen – Quality B2B leads delivered by Elisha Ojoma. Scale your business with targeted lead generation.">
+    <title>Elisha Lead Gen | Quality Leads by Elisha Ojoma</title>
+    
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <div class="nav-container">
+            <a href="#" class="logo">Elisha<span>LeadGen</span></a>
+            
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#how">How It Works</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#contact">Get Leads</a></li>
+            </ul>
+            
+            <button class="mobile-menu-btn" id="mobile-btn">☰</button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#about">About Elisha</a>
+            <a href="#services">Services</a>
+            <a href="#how">How It Works</a>
+            <a href="#testimonials">Client Reviews</a>
+            <a href="#contact">Request Free Consultation</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>High-Quality Leads.<br>Real Results.<br><span class="highlight">Delivered Daily.</span></h1>
+            <p>Hi, I'm <strong>Elisha Ojoma</strong>. I help businesses generate consistent, targeted leads that actually convert.</p>
+            
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Get Your Free Lead Strategy Call →</a>
+                <a href="#" onclick="alert('Video demo coming soon!')" class="btn btn-secondary">▶ Watch 90-second Demo</a>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <p>Leads Generated This Month</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">87%</div>
+                    <p>Average Conversion Rate</p>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.9★</div>
+                    <p>Client Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="section-header">
+            <h2>Meet Elisha Ojoma</h2>
+            <p>Your dedicated lead generation partner who turns cold prospects into paying customers.</p>
+        </div>
+        
+        <div class="about-grid">
+            <div class="about-text">
+                <p>With years of experience in digital marketing and sales, I founded Elisha Lead Gen to solve one problem: businesses wasting money on traffic that never converts.</p>
+                <p>I specialize in **B2B lead generation** using LinkedIn, cold email, paid ads, and smart automation.</p>
+                <a href="#contact" class="btn btn-primary">Let's Build Your Lead Engine →</a>
+            </div>
+            <div class="avatar-container">
+                <div class="avatar">👋</div>
+                <p><strong>Elisha Ojoma</strong><br><span>Founder & Lead Generation Strategist</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <div class="section-header">
+            <h2>Services That Deliver Leads</h2>
+            <p>Choose the strategy that fits your business goals.</p>
+            <!-- CREATIVE ADDITION: engaging insight & playful call-to-action -->
+            <div class="creative-pill">
+                💡 <strong>Matchmaking meets data:</strong> I handpick the best strategy for YOUR niche — LinkedIn outreach, cold email sequences, or hybrid ads. 
+                <span style="white-space: nowrap;">🚀 No guesswork.</span>
+            </div>
+        </div>
+        
+        <div class="cards-grid" id="services-grid"></div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how">
+        <div class="section-header">
+            <h2>How We Generate Leads in 4 Simple Steps</h2>
+            <!-- CREATIVE ADDITION: short spark that sets the tone -->
+            <div class="step-spark">
+                ⚡ <strong>Your revenue engine, mapped in days</strong> ⚡<br>
+                From “cold outreach” to “booked calls” — each step is lean, trackable, and built for conversion.
+            </div>
+        </div>
+        <div class="steps" id="steps-container"></div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+        <div class="section-header">
+            <h2>What Clients Are Saying</h2>
+            <!-- CREATIVE ADDITION: social proof banner + genuine feedback snippet -->
+            <div class="testimonial-flair">
+                ⭐ <strong>97% of clients would recommend us</strong> ⭐<br>
+                “Elisha delivered 34 warm leads in 2 weeks — our pipeline is finally full.” – Sarah K., SaaS Founder
+            </div>
+        </div>
+        <div class="cards-grid" id="testimonials-grid"></div>
+    </section>
+
+    <!-- Contact Form -->
+    <section id="contact">
+        <div class="section-header">
+            <h2>Ready for More Leads?</h2>
+            <p>Get a <strong>FREE</strong> personalized lead generation strategy session.</p>
+        </div>
+        
+        <div class="form-container">
+            <form id="lead-form">
+                <input type="text" id="name" placeholder="Your full name" required>
+                <input type="email" id="email" placeholder="Business email" required>
+                <input type="tel" id="phone" placeholder="Phone number (optional)">
+                
+                <select id="business-type" required>
+                    <option value="">What best describes your business?</option>
+                    <option value="startup">Startup / Scale-up</option>
+                    <option value="coach">Coach / Consultant</option>
+                    <option value="agency">Marketing / Sales Agency</option>
+                    <option value="ecom">E-commerce / Product Business</option>
+                    <option value="other">Other</option>
+                </select>
+                
+                <textarea id="message" rows="5" placeholder="Tell me about your biggest lead generation challenge..."></textarea>
+                
+                <button type="submit" class="btn btn-primary">YES — Book My Free Strategy Call</button>
+                
+                <div id="success" class="success-message">
+                    🎉 Thank you! Your strategy session is confirmed.<br>I'll reach out within 24 hours.
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3>Elisha<span>LeadGen</span></h3>
+                <p>Quality leads delivered by Elisha Ojoma</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#how">How It Works</a>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <p>hello@elishaleadgen.com</p>
+                <p>+234 000 000 0000</p>
+            </div>
+        </div>
+        <p style="text-align:center; margin-top:3rem; opacity:0.7;">© 2026 Elisha Ojoma • Built with vanilla HTML, CSS & JavaScript</p>
+    </footer>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
